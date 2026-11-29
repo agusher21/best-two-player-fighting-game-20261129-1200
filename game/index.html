@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Ember &amp; Tide: Shrine Clash — a two-player fighting game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #150a24;
+    color: #f4ecff;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  #game {
+    width: min(1280px, 100%);
+    aspect-ratio: 16 / 9;
+    background: #241430;
+    border: 3px solid #ffd23d;
+    border-radius: 10px;
+    box-shadow: 0 0 60px rgba(255, 90, 42, 0.25), 0 0 60px rgba(47, 212, 255, 0.18);
+    display: block;
+  }
+  .help {
+    font-size: 14px;
+    color: #cdbfe8;
+    text-align: center;
+    line-height: 1.5;
+  }
+  .help b { color: #ffd23d; }
+</style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div class="help">
+    <b>P1 EMBER</b> — A/D move · W jump · S block · F jab · G heavy · H special &nbsp;&nbsp;|&nbsp;&nbsp;
+    <b>P2 TIDE</b> — ←/→ move · ↑ jump · ↓ block · J jab · K heavy · L special<br>
+    Enter starts · P pauses · M mutes · R rematches · a friend taking P2's keys replaces the CPU
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
